@@ -43,9 +43,14 @@ clipboard and open the engine's home page, telling the reader to paste. Sending
 a `?q=` to a `copy` engine looks like it works and silently drops the prompt.
 
 [`registry/targets.schema.json`](registry/targets.schema.json) validates the
-file. The live copy is served at
-<https://askthis.dev/protocol/targets.json> and mirrored at
-`/.well-known/ask-targets.json`.
+file. The live copy is served at <https://askthis.dev/protocol/targets.json>.
+
+Not to be confused with `/.well-known/ai-share.json`, which is the other
+direction: that is how an individual **site** advertises which targets it
+supports and what its Ask Policy allows. The registry says which engines exist;
+`ai-share.json` says what one site does with them. See
+[spec/ask-targets.md](spec/ask-targets.md) and
+[spec/ask-policy.md](spec/ask-policy.md).
 
 ## Licence
 

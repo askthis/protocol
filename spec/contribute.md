@@ -37,16 +37,24 @@ unaffected.
 
 ## Where to propose
 
-A **public repository** is planned to host the registry source and an *Engine
-Proposal* issue template; this page will link it directly once it is live.
-
-Until then, send proposals to **[hello@askthis.io](mailto:hello@askthis.io)**
-with:
+Open an issue in the public repository —
+**[github.com/askthis/protocol](https://github.com/askthis/protocol)**. It holds
+the specification, the registry source, and an *Engine Proposal* issue template
+that collects what a proposal needs:
 
 - the engine name and homepage;
 - its prefill URL (with `{q}` where the prompt goes), **or** confirmation that
   it needs the `copy` fallback; and
 - for a spec change, the layer affected and the compatibility note above.
+
+**Please test the prefill before proposing `direct`.** Several engines accept a
+`?q=` parameter, open normally, and silently discard the prompt — the tab opens
+with an empty input, and it reads like the implementer's bug. That is exactly
+why Gemini, Copilot and DeepSeek are `copy` in the registry.
+
+Prefer email, or not sure it's a proposal? **[hello@askthis.io](mailto:hello@askthis.io)**
+works just as well — a question that turns out to be a spec ambiguity is worth
+more to us than a well-formed proposal.
 
 ## Extending without a proposal
 
