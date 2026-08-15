@@ -1,0 +1,10 @@
+# Blank issues are off on purpose: an engine proposal without the `method`
+# evidence cannot be acted on, and the template is what collects it.
+blank_issues_enabled: false
+contact_links:
+  - name: Read the spec first
+    url: https://askthis.dev/protocol
+    about: The three layers — Cited Ask, Ask Targets, Ask Policy — and the governance rules.
+  - name: A question rather than a proposal
+    url: mailto:hello@askthis.io
+    about: Ambiguities in the spec are worth more to us than well-formed proposals. Just ask.

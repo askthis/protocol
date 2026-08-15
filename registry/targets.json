@@ -1,0 +1,90 @@
+{
+  "$schema": "https://askthis.dev/protocol/targets.schema.json",
+  "version": "1.0",
+  "targets": [
+    {
+      "id": "claude",
+      "label": "Claude",
+      "method": "direct",
+      "url": "https://claude.ai/new?q={q}"
+    },
+    {
+      "id": "gemini",
+      "label": "Gemini",
+      "method": "copy",
+      "url": "https://gemini.google.com/app"
+    },
+    {
+      "id": "chatgpt",
+      "label": "ChatGPT",
+      "method": "direct",
+      "url": "https://chatgpt.com/?q={q}"
+    },
+    {
+      "id": "copilot",
+      "label": "Copilot",
+      "method": "copy",
+      "url": "https://copilot.microsoft.com/"
+    },
+    {
+      "id": "grok",
+      "label": "Grok",
+      "method": "direct",
+      "url": "https://grok.com/?q={q}"
+    },
+    {
+      "id": "perplexity",
+      "label": "Perplexity",
+      "method": "direct",
+      "url": "https://www.perplexity.ai/search?q={q}"
+    },
+    {
+      "id": "mistral",
+      "label": "Mistral",
+      "method": "direct",
+      "url": "https://chat.mistral.ai/chat?q={q}"
+    },
+    {
+      "id": "deepseek",
+      "label": "DeepSeek",
+      "method": "copy",
+      "url": "https://chat.deepseek.com/"
+    },
+    {
+      "id": "duckduckgo",
+      "label": "DuckDuckGo",
+      "method": "direct",
+      "url": "https://duck.ai/?q={q}"
+    },
+    {
+      "id": "brave",
+      "label": "Brave",
+      "method": "direct",
+      "url": "https://search.brave.com/ask?q={q}"
+    },
+    {
+      "id": "kagi",
+      "label": "Kagi",
+      "method": "direct",
+      "url": "https://kagi.com/assistant?q={q}"
+    },
+    {
+      "id": "consensus",
+      "label": "Consensus",
+      "method": "direct",
+      "url": "https://consensus.app/?q={q}"
+    },
+    {
+      "id": "scispace",
+      "label": "SciSpace",
+      "method": "direct",
+      "url": "https://scispace.com/?q={q}"
+    },
+    {
+      "id": "andisearch",
+      "label": "Andi",
+      "method": "direct",
+      "url": "https://andisearch.com/?q={q}"
+    }
+  ]
+}

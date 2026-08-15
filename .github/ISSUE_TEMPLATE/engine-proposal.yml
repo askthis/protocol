@@ -1,0 +1,78 @@
+name: Engine proposal (Ask Target)
+description: Propose an AI engine for the Ask Targets registry
+title: "Add engine: "
+labels: ["engine-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for proposing an engine. The registry records **what exists and how to open it** —
+        it never ranks or endorses, so please keep the label factual.
+
+  - type: input
+    id: engine_id
+    attributes:
+      label: Proposed id
+      description: Short, lowercase, stable forever — consumers store it. No version numbers or company names that may change (`chatgpt-4`, `bing-copilot`).
+      placeholder: perplexity
+    validations:
+      required: true
+
+  - type: input
+    id: label
+    attributes:
+      label: Label
+      description: The engine's own display name. No marketing claim ("Perplexity", not "Perplexity — the answer engine").
+      placeholder: Perplexity
+    validations:
+      required: true
+
+  - type: input
+    id: homepage
+    attributes:
+      label: Homepage
+      placeholder: https://www.perplexity.ai/
+    validations:
+      required: true
+
+  - type: dropdown
+    id: method
+    attributes:
+      label: Method
+      description: |
+        `direct` — the engine accepts a prefilled prompt in the URL.
+        `copy` — it does not, so the prompt goes to the clipboard and we open its home page.
+      options:
+        - direct
+        - copy
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: For `direct`, the prefill URL with `{q}` where the prompt goes. For `copy`, the plain home URL.
+      placeholder: https://www.perplexity.ai/search?q={q}
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: tested
+    attributes:
+      label: Prefill verification
+      description: |
+        This is the one that matters. Several engines accept `?q=`, open normally, and **silently ignore it** —
+        the tab opens, the input is empty, and it reads as the implementer's bug. `gemini`, `copilot` and
+        `deepseek` are `copy` in the registry for exactly this reason.
+      options:
+        - label: I opened the URL above in a fresh browser profile and confirmed the question really appears in the engine's input (or, for `copy`, that the prefill does **not** work).
+          required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Regional availability, login requirements, prompt-length limits, or anything that would surprise an implementer.
+    validations:
+      required: false
